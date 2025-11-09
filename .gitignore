@@ -1,0 +1,19 @@
+# Node
+node_modules
+dist
+.env
+.vscode
+.DS_Store
+
+# Vite build
+build
+.cache
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+Thumbs.db
